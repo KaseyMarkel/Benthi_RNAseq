@@ -1,0 +1,7 @@
+# fennel-sallow-6a: raw reads and alignments are too big for git; keep them beside the repo
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+.DS_Store
